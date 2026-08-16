@@ -1,0 +1,177 @@
+{
+  "metadata": {
+    "siteName": "Beyond Limits",
+    "titleDefault": "Beyond Limits — Root. Explore. Rise.",
+    "description": "Discover your mind, emotions, body and values through a calm, evidence-based journey. Root, explore, rise."
+  },
+  "nav": {
+    "home": "Home",
+    "approaches": "Approach",
+    "dailyPractice": "Daily Awareness & Transformation",
+    "journal": "Discovery Journal",
+    "contact": "Contact",
+    "cta": "Start Exploring",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu"
+  },
+  "hero": {
+    "eyebrow": "Beyond Limits",
+    "headline": "Find your roots, discover yourself, rise.",
+    "sub": "Get to know your mind, emotions, body and values through a calm, evidence-based journey. Beyond Limits is a digital experience for knowing yourself more consciously.",
+    "ctaPrimary": "Start the Program",
+    "ctaSecondary": "See the Approach"
+  },
+  "need": {
+    "eyebrow": "Why Now",
+    "title": "Most of us move forward without truly knowing ourselves.",
+    "body": "The pace of daily life pushes our relationship with ourselves into the background. Beyond Limits is built for you to pause and look — without rushing, at your own pace.",
+    "points": [
+      {
+        "title": "Living on autopilot",
+        "body": "Days start to blur together, and most decisions happen without real awareness."
+      },
+      {
+        "title": "Not naming what you feel",
+        "body": "You try to cope with emotions without first knowing what they are."
+      },
+      {
+        "title": "Losing sight of purpose",
+        "body": "It takes a pause to remember what actually matters to you."
+      }
+    ]
+  },
+  "approaches": {
+    "eyebrow": "Root",
+    "title": "Get to know yourself from seven angles",
+    "intro": "Each area opens a different door to seeing yourself more clearly. Follow the order, or start wherever calls to you.",
+    "items": [
+      {
+        "title": "Self-Awareness",
+        "body": "Learn to notice your own patterns, reactions and preferences."
+      },
+      {
+        "title": "Mind & Thought Awareness",
+        "body": "Observe your thoughts, and practice watching them without merging with them."
+      },
+      {
+        "title": "Emotional Awareness",
+        "body": "Name your emotions, and learn to understand them without suppressing them."
+      },
+      {
+        "title": "Body Awareness",
+        "body": "Listen to what your body is telling you, and reconnect with it."
+      },
+      {
+        "title": "Self-Compassion & Self-Worth",
+        "body": "Practice offering yourself the kindness you'd give a friend."
+      },
+      {
+        "title": "Purpose & Goals",
+        "body": "Get clear on what genuinely moves you forward."
+      },
+      {
+        "title": "Life Balance",
+        "body": "See where your energy actually goes, and set balance on your own terms."
+      }
+    ]
+  },
+  "dailyPracticeTeaser": {
+    "eyebrow": "Root",
+    "title": "Daily Awareness & Transformation",
+    "subtitle": "Part 1: Discover Yourself",
+    "body": "The first part of the 56-day journey has begun. Each day brings a short read, an exercise, and a note space that's yours alone as you find your roots.",
+    "cta": "See the Program",
+    "dayLabel": "Day"
+  },
+  "dailyPractice": {
+    "eyebrow": "Root",
+    "title": "Daily Awareness & Transformation",
+    "intro": "A short read, an exercise, and a note space of your own, every day. Follow the order, or start on whichever day calls to you.",
+    "dayLabel": "Day",
+    "bonusLabel": "Bonus Guide",
+    "backToList": "Back to all days",
+    "prevDay": "Previous day",
+    "nextDay": "Next day",
+    "noteLabel": "Your Notes",
+    "notePlaceholder": "Write here…",
+    "saved": "Saved",
+    "notAvailable": "This content is currently only available in Turkish. We're working on the English translation.",
+    "backHome": "Back to home"
+  },
+  "science": {
+    "eyebrow": "Explore",
+    "title": "Our guidance runs on sources, not intuition.",
+    "body": "Our content draws on positive psychology, cognitive approaches and mindfulness research. You're treated as the expert on your own life — not a diagnosis to be filed.",
+    "points": [
+      "Content grounded in credible research",
+      "Open references and source lists",
+      "A companion to therapy, not a replacement"
+    ]
+  },
+  "journal": {
+    "eyebrow": "Discovery Journal",
+    "title": "Your thoughts stay on your own page.",
+    "body": "Answer the prompts in each approach in your own words. What you write stays only on your device.",
+    "bullets": [
+      "Guided prompts for every area",
+      "Come back at your own pace, any time",
+      "Yours alone — it stays with you"
+    ],
+    "cta": "Try the Journal"
+  },
+  "closing": {
+    "eyebrow": "Rise",
+    "title": "The boundary is wherever you draw it.",
+    "body": "Rooting and exploring build the ground you need to rise. Start now, at your own tempo.",
+    "cta": "Begin the Journey"
+  },
+  "footer": {
+    "tagline": "Root. Explore. Rise.",
+    "rights": "All rights reserved."
+  },
+  "journalPage": {
+    "eyebrow": "Discovery Journal",
+    "title": "This page is yours.",
+    "intro": "The prompts below gently open a door into each area of awareness. Start with whichever one calls to you, and stop whenever you like.",
+    "privacyNote": "What you write is stored only in this browser — nothing is sent to our servers.",
+    "placeholder": "Write here…",
+    "saved": "Saved",
+    "prompts": [
+      {
+        "area": "Self-Awareness",
+        "question": "When did you notice yourself most clearly today?"
+      },
+      {
+        "area": "Mind",
+        "question": "Which thought keeps repeating in your mind?"
+      },
+      {
+        "area": "Emotion",
+        "question": "What emotion can you name right now?"
+      },
+      {
+        "area": "Body",
+        "question": "What is your body telling you right now?"
+      },
+      {
+        "area": "Self-Compassion",
+        "question": "How could you have been kinder to yourself today?"
+      },
+      {
+        "area": "Purpose",
+        "question": "What genuinely moves you forward?"
+      },
+      {
+        "area": "Balance",
+        "question": "Where did your energy go this week?"
+      }
+    ]
+  },
+  "contactPage": {
+    "eyebrow": "Contact",
+    "title": "Get in touch",
+    "body": "Questions, collaborations or feedback — we'd like to hear from you.",
+    "emailLabel": "Email",
+    "email": "hello@beyondlimits.com"
+  }
+}

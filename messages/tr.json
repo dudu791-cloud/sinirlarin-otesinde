@@ -1,0 +1,177 @@
+{
+  "metadata": {
+    "siteName": "Sınırların Ötesinde",
+    "titleDefault": "Sınırların Ötesinde — Köklen. Keşfet. Kanatlan.",
+    "description": "Zihnini, duygularını, bedenini ve değerlerini bilimsel temelli, sakin bir rehberlikle keşfet. Köklen, keşfet, kanatlan."
+  },
+  "nav": {
+    "home": "Anasayfa",
+    "approaches": "Yaklaşımlar",
+    "dailyPractice": "Günlük Farkındalık ve Dönüşüm",
+    "journal": "Keşif Defteri",
+    "contact": "İletişim",
+    "cta": "Keşfe Başla",
+    "menuOpen": "Menüyü aç",
+    "menuClose": "Menüyü kapat"
+  },
+  "hero": {
+    "eyebrow": "Sınırların Ötesinde",
+    "headline": "Köklerini bul, kendini keşfet, kanatlan.",
+    "sub": "Zihnini, duygularını, bedenini ve değerlerini bilimsel temelli, sakin bir rehberlikle tanı. Sınırların Ötesinde, kendini daha bilinçli tanımanı sağlayan bir keşif deneyimidir.",
+    "ctaPrimary": "Programa Başla",
+    "ctaSecondary": "Yaklaşımı Gör"
+  },
+  "need": {
+    "eyebrow": "Neden Şimdi",
+    "title": "Çoğumuz kendimizi tanımadan ilerliyoruz.",
+    "body": "Günlük hayatın hızı, kendimizle kurduğumuz bağı arka plana atar. Sınırların Ötesinde, durup bakman için tasarlandı — aceleye getirmeden, kendi hızında.",
+    "points": [
+      {
+        "title": "Otomatik pilotta yaşamak",
+        "body": "Günler birbirine benziyor, kararların çoğu farkında olmadan alınıyor."
+      },
+      {
+        "title": "Duygunu adlandıramamak",
+        "body": "Ne hissettiğini bilmeden onunla baş etmeye çalışıyorsun."
+      },
+      {
+        "title": "Amacı gözden kaçırmak",
+        "body": "Neyin gerçekten önemli olduğunu hatırlamak için bir an durmak gerekiyor."
+      }
+    ]
+  },
+  "approaches": {
+    "eyebrow": "Köklen",
+    "title": "Kendini yedi açıdan tanı",
+    "intro": "Her alan, kendini daha net görmen için ayrı bir kapı aralar. Sırayla ya da canının istediği yerden başlayabilirsin.",
+    "items": [
+      {
+        "title": "Öz-farkındalık",
+        "body": "Kendi kalıplarını, tepkilerini ve tercihlerini fark etmeyi öğren."
+      },
+      {
+        "title": "Zihin ve Düşünce Farkındalığı",
+        "body": "Düşüncelerini gözlemle, onlarla özdeşleşmeden bakmayı dene."
+      },
+      {
+        "title": "Duygusal Farkındalık",
+        "body": "Duygularını adlandır, onları bastırmadan anlamayı öğren."
+      },
+      {
+        "title": "Beden Farkındalığı",
+        "body": "Bedeninin sana ne anlattığını dinle, onunla yeniden bağ kur."
+      },
+      {
+        "title": "Öz-şefkat ve Öz-değer",
+        "body": "Kendine, bir arkadaşına gösterdiğin nazikliği göstermeyi dene."
+      },
+      {
+        "title": "Amaç ve Hedefleri Keşfetme",
+        "body": "Seni gerçekten hareket ettiren şeyin ne olduğunu netleştir."
+      },
+      {
+        "title": "Yaşam Dengesi",
+        "body": "Enerjini nereye verdiğini gör, dengeyi kendi ölçünle kur."
+      }
+    ]
+  },
+  "dailyPracticeTeaser": {
+    "eyebrow": "Köklen",
+    "title": "Günlük Farkındalık ve Dönüşüm",
+    "subtitle": "Bölüm 1: Kendini Keşfet",
+    "body": "56 günlük yolculuğun ilk bölümü başladı. Her gün kısa bir okuma, bir egzersiz ve kendine ait bir not alanıyla köklerine iniyorsun.",
+    "cta": "Programı Gör",
+    "dayLabel": "Gün"
+  },
+  "dailyPractice": {
+    "eyebrow": "Köklen",
+    "title": "Günlük Farkındalık ve Dönüşüm",
+    "intro": "Her gün kısa bir okuma, bir egzersiz ve kendine ait bir not alanı. Sırayla ilerleyebilir ya da canının istediği günden başlayabilirsin.",
+    "dayLabel": "Gün",
+    "bonusLabel": "Ek Rehber",
+    "backToList": "Tüm günlere dön",
+    "prevDay": "Önceki gün",
+    "nextDay": "Sonraki gün",
+    "noteLabel": "Senin Notların",
+    "notePlaceholder": "Buraya yaz…",
+    "saved": "Kaydedildi",
+    "notAvailable": "Bu içerik şu anda yalnızca Türkçe olarak yayında. İngilizce çevirisi üzerinde çalışıyoruz.",
+    "backHome": "Anasayfaya dön"
+  },
+  "science": {
+    "eyebrow": "Keşfet",
+    "title": "Rehberliğimiz sezgiyle değil, kaynakla ilerler.",
+    "body": "İçeriklerimiz pozitif psikoloji, bilişsel yaklaşımlar ve farkındalık araştırmalarından beslenir. Seni bir teşhis nesnesi gibi değil, kendi hayatının uzmanı gibi ele alır.",
+    "points": [
+      "Güvenilir araştırmalara dayanan içerik",
+      "Açık kaynak ve referans listeleri",
+      "Terapinin yerine değil, yanında"
+    ]
+  },
+  "journal": {
+    "eyebrow": "Keşif Defteri",
+    "title": "Düşüncelerin kendi sayfanda kalsın.",
+    "body": "Her yaklaşımda karşına çıkan sorulara kendi cümlelerinle cevap ver. Yazdıkların yalnızca senin cihazında tutulur.",
+    "bullets": [
+      "Her alan için yönlendirici sorular",
+      "Kendi hızında, istediğin zaman geri dön",
+      "Sadece sana ait, seninle kalır"
+    ],
+    "cta": "Defteri Dene"
+  },
+  "closing": {
+    "eyebrow": "Kanatlan",
+    "title": "Sınır, senin çizdiğin yerdir.",
+    "body": "Köklenmek ve keşfetmek, kanatlanmak için gereken zemini kurar. Şimdi kendi tempoyla başla.",
+    "cta": "Yolculuğa Başla"
+  },
+  "footer": {
+    "tagline": "Köklen. Keşfet. Kanatlan.",
+    "rights": "Tüm hakları saklıdır."
+  },
+  "journalPage": {
+    "eyebrow": "Keşif Defteri",
+    "title": "Bu sayfa, senin sayfan.",
+    "intro": "Aşağıdaki sorular, farkındalık alanlarının her birine nazikçe kapı aralar. İstediğin soruyla başla, istediğin an bırak.",
+    "privacyNote": "Yazdıkların yalnızca bu tarayıcıda saklanır, sunucularımıza hiçbir şey gönderilmez.",
+    "placeholder": "Buraya yaz…",
+    "saved": "Kaydedildi",
+    "prompts": [
+      {
+        "area": "Öz-farkındalık",
+        "question": "Bugün kendini en çok ne zaman fark ettin?"
+      },
+      {
+        "area": "Zihin",
+        "question": "Zihninde en sık tekrar eden düşünce hangisi?"
+      },
+      {
+        "area": "Duygu",
+        "question": "Şu an adını koyabildiğin duygu ne?"
+      },
+      {
+        "area": "Beden",
+        "question": "Bedenin sana şu an ne söylüyor?"
+      },
+      {
+        "area": "Öz-şefkat",
+        "question": "Bugün kendine nasıl daha nazik olabilirdin?"
+      },
+      {
+        "area": "Amaç",
+        "question": "Seni gerçekten hareket ettiren şey ne?"
+      },
+      {
+        "area": "Denge",
+        "question": "Enerjini bu hafta nereye verdin?"
+      }
+    ]
+  },
+  "contactPage": {
+    "eyebrow": "İletişim",
+    "title": "Bize ulaş",
+    "body": "Sorular, iş birlikleri ya da geri bildirimlerin için bize yazabilirsin.",
+    "emailLabel": "E-posta",
+    "email": "merhaba@beyondlimits.com"
+  }
+}
